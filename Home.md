@@ -58,7 +58,7 @@ Putting everything together, on each power on the sequence in the diagram above 
 
 # User Input
 
-The user must enter a 3-word passphrase to unlock the device on every power on, and potentially to recover a device using an 18-word mnemonic. Polly does not have a touchscreen, and only has 4 input buttons. To accomplish this, each button is associated with 6 to 8 letters of the alphabet. The user simply 'types' words out by tapping buttons associated with the letters of the words they are trying to enter, much like 'spelling' using phone buttons. The trick is that all words used for the mnemonic and passphrase have unique combinations of 4-button presses such that there is no overlap. This allows efficient words entry with limited buttons. 
+The user must enter a 3-word passphrase to unlock the device on every power on, and potentially to recover a device using an 18-word mnemonic. Polly does not have a touchscreen, and only has 4 input buttons. To accomplish this, each button is associated with 6 to 8 letters of the alphabet. The user simply 'types' words out by tapping buttons associated with the letters of the words they are trying to enter, much like 'spelling' using phone buttons. The trick is that all words used for the mnemonic and passphrase have unique combinations of 4-button presses such that there is no overlap. This allows efficient word entry with limited buttons. 
 
 [BIP32]: https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki
 [BIP39]: https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
