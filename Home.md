@@ -42,13 +42,15 @@ The seed must be stored in Polly for use each time the device is powered on and 
 
 ## Passphrase Entry
 ![Passphrase entry](https://www.lucidchart.com/publicSegments/view/c907dcc8-2d66-4a0a-bd28-2c2a60788c07/image.png)
+Each time Polly is powered on, the user is prompted to enter a three word passphrase (more on how that is done with 4 input buttons later). This passphrase is used to create the store key on every power-on. The store key, in turn, is used to decrypt the key chain seed. AES-128 encryption is used to store the seed on the device's flash.
 
-
+## Complete System
 ![](https://www.lucidchart.com/publicSegments/view/8841ce0e-8a7f-444c-97d6-78e1f49de577/image.png)
+Putting everything together, on each power on the sequence in the diagram above occurs to get the seed into device memory to support both public key generation operations and to get the private keys for transaction signing.
 
 # User Input
 
-TODO
+
 
 [BIP32]: https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki
 [BIP39]: https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
