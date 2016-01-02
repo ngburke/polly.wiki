@@ -30,7 +30,7 @@ The CC2538 was chosen for its large flash capacity, very low power CPU operation
 
 # Security Model
 
-TODO
+![](https://www.lucidchart.com/publicSegments/view/c907dcc8-2d66-4a0a-bd28-2c2a60788c07/image.png)
 
 # User Input
 
