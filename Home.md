@@ -1,6 +1,6 @@
 # Foreward
 
-Polly was a Bitcoin hardware wallet project started in 2014 and terminated in late 2015. Difficulties with the physical hardware development contractor and pressures from my day job led me to abandon this project before launch. A functional PCB was fabricated and Polly was able to receive user input, display on the LCD screen, and return signed Bitcoin transactions supplied by the python test bench via USB and Bluetooth. 
+Polly was a Bitcoin hardware wallet project started in 2014 and terminated in late 2015. A functional PCB was fabricated and Polly was able to receive user input, display on the LCD screen, and return signed Bitcoin transactions supplied by the python test bench via USB and Bluetooth. Difficulties with the physical hardware development contractor and pressures from my day job led me to abandon this project before launch.
 
 The source code for the firmware and test [harness](https://github.com/ngburke/pollyaudit) is now fully open source for anyone to use as they please. I am not planning to continue any development, but for those with questions about the firmware or hardware feel free to contact me.
 
