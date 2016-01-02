@@ -1,4 +1,4 @@
-![](https://www.lucidchart.com/documents/view/1a9ea427-a726-4e2f-8fa2-0bb7ad6c8b66)# Foreward
+# Foreward
 
 Polly was a Bitcoin hardware wallet project started in 2014 and terminated in late 2015. Difficulties with the physical hardware development contractor and pressures from my day job led me to abandon this project before launch. The source code for the firmware and test harness is now fully open source for anyone to use as they please. I am not planning to continue any development, but for those with questions about the firmware or hardware feel free to contact me.
 
