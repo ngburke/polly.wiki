@@ -28,4 +28,12 @@ Polly firmware runs with the following hardware:
 
 The CC2538 was chosen for its large flash capacity, very low power CPU operation (Cortex M3), native USB2.0 support, and the ability to offload the computationally demanding elliptic curve cryptography. The Sharp memory LCD allows for excellent contrast in both full sun and night operation (using a frontlight) with a very low power consumption. The RN42 bluetooth module allows for wireless communication with the Bitcoin wallet software running on a desktop, smartphone, laptop, etc. 
 
+# Security Model
+
+TODO
+
+# User Input
+
+TODO
+
 [BIP32]: https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki
