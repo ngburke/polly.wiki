@@ -13,6 +13,9 @@ Polly allows the untrusted Bitcoin wallet software to perform the following oper
 * Provide another source of entropy for generating the initial seed
 * Get a new public Bitcoin address
 * Request signing of a transaction
+* Download a new firmware
+
+For more information on the communication protocol see the [PollyCom](https://github.com/ngburke/pollycom) python-based test bench.
 
 # Hardware
 
