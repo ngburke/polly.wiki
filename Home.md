@@ -9,5 +9,5 @@ Polly is what some call a 'hardware wallet'. However, more accurately it is a ke
 Polly firmware runs with the following hardware:
 
 * CC2538 running an ARM Cortex M3 CPU
-* 
+  * test
 
